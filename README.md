@@ -1,17 +1,5 @@
 <h2 align="center">
-    <i>NeonFilter-Bot</i>
-</h2>
-
-<img src="https://files.catbox.moe/tc8drk.jpg" alt="logo" target="/blank">
-
-_**Watch on Telegram as [ZeroFilter-Bot](https://t.me/zerofilterbot)**_
-
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=ZERO+FILTER+BOT+!!;CREATED+BY+MYSELFNEON+⚡;CODED+WITH+ADVANCED+FEATURES+📝&color=00FF00)
-<a href="https://github.com/MyselfNeon/NeonFilter-Bot/blob/master/LICENSE"> <img src="https://img.shields.io/badge/License- GPL 2.0 license -blueviolet?style=for-the-badge" alt="License" /> </a>
-<a href="https://www.python.org/"> <img src="https://img.shields.io/badge/Written%20in-Python-skyblue?style=for-the-badge&logo=python" alt="Python" /> </a>
-<a href="https://pypi.org/project/Pyrogram/"> <img src="https://img.shields.io/pypi/v/pyrogram?color=white&label=pyrogram&logo=python&logoColor=blue&style=for-the-badge" /></a>
-<a href="https://github.com/Myselfneon/NeonFilter-Bot"> <img src="https://img.shields.io/github/repo-size/myselfneon/NeonFilter-bot?color=skyblue&logo=github&logoColor=blue&style=for-the-badge" /></a>
-<a href="https://github.com/MyselfNeon/NeonFilter-Bot"> <img src="https://img.shields.io/github/last-commit/MyselfNeon/NeonFilter-Bot?color=black&logo=github&logoColor=black&style=for-the-badge" /></a>
+    <i>AswaxFilter-Bot</i>
 
 ### _Main Features_  🌟
 <b><i>
@@ -156,36 +144,8 @@ restart  - 𝑅𝑒𝑠𝑡𝑎𝑟𝑡 𝐵𝑜𝑡 𝑆𝑒𝑟𝑣𝑒𝑟
 ```
 <b><i>⪼ Copy all Commands and paste it in <a href='https://t.me/botfather'>BotFather</a> to apply commands.
 
-<h3>Contact Developer 👨‍💻</h3>
 
-[![Contact Developer](https://img.shields.io/badge/Contact-Developer-blue?logo=telegram)](https://t.me/MyselfNeon)    
-[![Telegram Channel](https://img.shields.io/badge/Telegram-Main%20Channel-blue?logo=telegram)](https://t.me/neonfiles)  
-Join My <a href='https://t.me/neonfiles'>Update Channel</a> For More Update Regarding Repo.
 
-<h3>Page Visits Counter 📈</h3>
-<a href="https://github.com/MyselfNeon/NeonFilter-Bot"><img alt="Cute Count" src="https://count.getloli.com/get/@NeonFilter-Bot?theme=rule34" /></a>
-
-<b>This is total number of visitors who have watched this Repo.
-
-### _Special Thanks_  🙏
- - <b>Thanks To [Pyrogram Library](https://github.com/pyrogram/pyrogram) & [Pyrofork Library](https://github.com/Mayuri-Chan/pyrofork) open-source.
- - Thanks To [Neon An](https://t.me/MyselfNeon) To Modify And Add Amazing Features in Repo
- - Thanks To [Eva Marie](https://t.me/TeamEvamaria) For Base
- - Thanks To Everyone who have contributed In This repo</b>
-
-### _Note_ 📝
- 
-[![Contact Developer](https://img.shields.io/badge/Telegram-Contact%20Developer-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://telegram.me/MyselfNeon)   
-<b>Fork The Repo And Edit As Per Your Needs. Repo is fully Customizable </b>
-
-### _Licensing & Restrictions_  📜
-[![GNU Affero General Public License 2.0](https://www.gnu.org/graphics/agplv3-155x51.png)](https://www.gnu.org/licenses/agpl-3.0.en.html#header)    
-<b>Licensed under [GNU AGPL 2.0.](https://github.com/MyselfNeon/NeonFilter-Bot/blob/main/LICENSE)  
-Selling The Codes To Other People For Money Is *Strictly Prohibited*.</b>
-
-</pre>
-</p>
-</details>
 
 
 
